@@ -6,7 +6,7 @@
     <arg name="gui" default="true" />
     <arg name="headless" default="false" />
     <arg name="debug" default="false" />
-    <arg name="world" default="tianracer_racetrack" />
+    <arg name="world" default="racecar_runway_barrierfree" />
     <arg name="robot_name" />
     <!-- <arg name="robot_name" default="tianracer" if="$(eval arg('robot_name') == '/')"/> -->
     <!-- <arg name="robot_name" value="$(arg robot_name)" unless="$(eval arg('robot_name') == '/')" /> -->
